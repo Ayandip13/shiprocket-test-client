@@ -57,7 +57,9 @@ export function SellerOrdersPage() {
 
   if (isLoading) return <div className="p-6 text-slate-500">Loading fulfillment orders...</div>;
 
-  const apiBaseOrigin = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1').replace('/api/v1', '');
+  const apiBaseOrigin = (
+    import.meta.env.VITE_API_BASE_URL || 'https://shiprocket-test-server.onrender.com/api/v1'
+  ).replace('/api/v1', '');
 
   return (
     <div className="space-y-6">
