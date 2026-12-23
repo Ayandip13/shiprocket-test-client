@@ -1,8 +1,9 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { Terminal, Activity, Truck, Webhook, Sliders, Bike } from 'lucide-react';
+import { Terminal, Activity, Truck, Webhook, Sliders, Bike, Layers } from 'lucide-react';
 
 const NAV = [
-  { to: '/admin', label: 'Shiprocket Playground', icon: Terminal, exact: true },
+  { to: '/admin', label: 'Shiprocket & Compare', icon: Terminal, exact: true },
+  { to: '/admin/ecosystem', label: 'Ecosystem Lab (WB/NDR)', icon: Layers },
   { to: '/admin/porter', label: 'Porter Playground', icon: Bike },
   { to: '/admin/hybrid', label: 'Hybrid Routing & Geo', icon: Sliders },
   { to: '/admin/logs', label: 'API Logs & Health', icon: Activity },

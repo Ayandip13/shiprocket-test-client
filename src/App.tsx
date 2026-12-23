@@ -18,6 +18,7 @@ import { SellerProductsPage } from './pages/seller/SellerProductsPage';
 import { SellerPickupAddressesPage } from './pages/seller/SellerPickupAddressesPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminPlaygroundPage } from './pages/admin/AdminPlaygroundPage';
+import { AdminEcosystemPage } from './pages/admin/AdminEcosystemPage';
 import { AdminPorterPlaygroundPage } from './pages/admin/AdminPorterPlaygroundPage';
 import { AdminHybridPage } from './pages/admin/AdminHybridPage';
 import { AdminLogsPage } from './pages/admin/AdminLogsPage';
@@ -114,6 +115,7 @@ export function App() {
               }
             >
               <Route index element={<AdminPlaygroundPage />} />
+              <Route path="ecosystem" element={<AdminEcosystemPage />} />
               <Route path="porter" element={<AdminPorterPlaygroundPage />} />
               <Route path="hybrid" element={<AdminHybridPage />} />
               <Route path="logs" element={<AdminLogsPage />} />
